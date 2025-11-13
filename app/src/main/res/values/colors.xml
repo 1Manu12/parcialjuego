@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="amarillo_Claro">#FFFACD</color>
+    <color name="amarillo_Estándar">#FFFF00</color>
+    <color name="amarillo_dorado">#FFD700</color>
+    <color name="mostaza">#E1AD01</color>
+    <color name="ámbar">#FFBF00</color>
+    <color name="naranjo_claro">#FFA500</color>
+    <color name="mandarina">#FF8C00</color>
+    <color name="naranjo_Quemado">#CC5500</color>
+    <color name="rojo_Anaranjado">#FF4500</color>
+    <color name="rojo_Claro">#FF6347</color>
+    <color name="rojo_Brillante">#FF0000</color>
+    <color name="rojo_Oscuro">#8B0000</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="ic_launcher_foreground">#000000</color>
+</resources>
